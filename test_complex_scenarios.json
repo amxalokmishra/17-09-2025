@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Tree Problem",
+    "request": {
+      "question_id": "lca",
+      "title": "Lowest Common Ancestor",
+      "description": "Find LCA in binary tree",
+      "signature": {
+        "function_name": "lowestCommonAncestor",
+        "parameters": [
+          { "name": "root", "type": "Tree<int>" },
+          { "name": "p", "type": "Tree<int>" },
+          { "name": "q", "type": "Tree<int>" }
+        ],
+        "returns": { "type": "Tree<int>" }
+      },
+      "language": "java"
+    }
+  },
+  {
+    "name": "Graph Problem",
+    "request": {
+      "question_id": "detect-cycle",
+      "title": "Detect Cycle",
+      "description": "Detect cycle in graph",
+      "signature": {
+        "function_name": "detectCycle",
+        "parameters": [
+          { "name": "graph", "type": "Graph" }
+        ],
+        "returns": { "type": "bool" }
+      },
+      "language": "python"
+    }
+  },
+  {
+    "name": "Nested Lists",
+    "request": {
+      "question_id": "merge-k-lists",
+      "title": "Merge K Lists",
+      "description": "Merge k sorted lists",
+      "signature": {
+        "function_name": "mergeKLists",
+        "parameters": [
+          { "name": "lists", "type": "List<int[]>" }
+        ],
+        "returns": { "type": "List<int>" }
+      },
+      "language": "cpp"
+    }
+  }
+]

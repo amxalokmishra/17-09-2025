@@ -1,0 +1,30 @@
+# SSH Config for Multiple GitHub Accounts
+# Copy this to ~/.ssh/config
+
+# Personal GitHub Account
+Host github.com-personal
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_personal
+    IdentitiesOnly yes
+
+# Company GitHub Account
+Host github.com-company
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_company
+    IdentitiesOnly yes
+
+# Another GitHub Account (if needed)
+Host github.com-other
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_other
+    IdentitiesOnly yes
+
+# Default GitHub (optional)
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_personal
+    IdentitiesOnly yes
